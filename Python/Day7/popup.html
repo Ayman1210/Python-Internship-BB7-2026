@@ -1,0 +1,130 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Website Data Extractor</title>
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <header>
+        <h1>Website Data Extractor</h1>
+        <p>Collect information from any webpage</p>
+    </header>
+
+    <section class="card">
+
+        <h2>Select Data Categories</h2>
+
+        <label>
+            <input type="checkbox"
+                   name="category"
+                   value="headings"
+                   checked>
+            Headings
+        </label>
+
+        <label>
+            <input type="checkbox"
+                   name="category"
+                   value="links"
+                   checked>
+            Links
+        </label>
+
+        <label>
+            <input type="checkbox"
+                   name="category"
+                   value="images"
+                   checked>
+            Images
+        </label>
+
+        <label>
+            <input type="checkbox"
+                   name="category"
+                   value="tables"
+                   checked>
+            Tables
+        </label>
+
+        <button id="extractBtn">Extract Data</button>
+
+    </section>
+
+    <section class="card">
+
+        <h2>Extraction Counts</h2>
+
+        <div class="counts">
+
+            <div>
+                <strong id="headingCount">0</strong>
+                <span>Headings</span>
+            </div>
+
+            <div>
+                <strong id="linkCount">0</strong>
+                <span>Links</span>
+            </div>
+
+            <div>
+                <strong id="imageCount">0</strong>
+                <span>Images</span>
+            </div>
+
+            <div>
+                <strong id="tableCount">0</strong>
+                <span>Tables</span>
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="card">
+
+        <h2>Preview</h2>
+
+        <div id="status">
+            Select categories and click Extract Data.
+        </div>
+
+        <div id="preview">
+            No data available.
+        </div>
+
+    </section>
+
+    <section class="card">
+
+        <h2>Export Data</h2>
+
+        <select id="format">
+            <option value="json">JSON Format</option>
+            <option value="csv">CSV Format</option>
+        </select>
+
+        <button id="downloadBtn" disabled>
+            Download File
+        </button>
+
+    </section>
+
+    <footer>
+        Website Data Extractor | Version 1.0
+    </footer>
+
+</div>
+
+<script src="popup.js"></script>
+
+</body>
+</html>
